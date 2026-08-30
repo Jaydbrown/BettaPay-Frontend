@@ -26,6 +26,12 @@ import {
 } from "@stellar/stellar-sdk";
 import { signWithFreighter } from "@/lib/stellar/freighter";
 import { apiClient } from "@/lib/api/axios";
+import {
+  SOROBAN_RPC_URL,
+  STELLAR_NETWORK_PASSPHRASE,
+  SETTLEMENT_CONTRACT_ID,
+  MERCHANT_ADDRESS,
+} from "@/lib/config";
 import { MULTI_CURRENCY_ASSETS, MOCK_RATES, USE_MOCK_RATE_DATA } from "@/lib/utils/constants";
 import { WalletModalFallback } from "@/components/wallet/WalletModalFallback";
 import { WalletModalErrorBoundary } from "@/components/wallet/WalletModalErrorBoundary";
